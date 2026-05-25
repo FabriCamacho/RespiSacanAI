@@ -1,0 +1,16 @@
+# Deep Learning - PyTorch se instala con scripts/instalar.ps1 (nightly cu128 para RTX 5060)
+# torch y torchvision NO van aqui; el script instalar.ps1 los pone con soporte GPU
+timm>=1.0.0
+tqdm>=4.66.0
+
+# API
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+requests>=2.31.0
+
+# Evaluación y utilidades
+numpy>=1.24.0
+scikit-learn>=1.3.0
+matplotlib>=3.8.0
+Pillow>=10.0.0
